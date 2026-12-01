@@ -1,0 +1,31 @@
+{
+  "request": {
+    "pages": 6,
+    "binding": "left"
+  },
+  "result": {
+    "blank_pages": 2,
+    "sheets": [
+      {
+        "front": [
+          null,
+          1
+        ],
+        "back": [
+          2,
+          null
+        ]
+      },
+      {
+        "front": [
+          6,
+          3
+        ],
+        "back": [
+          4,
+          5
+        ]
+      }
+    ]
+  }
+}

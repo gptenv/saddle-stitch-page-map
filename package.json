@@ -1,0 +1,18 @@
+{
+  "name": "saddle-stitch-page-map",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@x402/core": "2.30.0",
+    "@x402/evm": "2.30.0",
+    "@x402/extensions": "2.30.0",
+    "@x402/hono": "2.30.0",
+    "hono": "4.13.7",
+    "zod": "4.6.6"
+  },
+  "version": "1.0.0",
+  "description": "Impose a booklet into front and back page pairs, inserting blanks when the page count is not a multiple of four."
+}

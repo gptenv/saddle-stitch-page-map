@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "pages": {
+      "type": "integer",
+      "exclusiveMinimum": 0,
+      "maximum": 400
+    },
+    "binding": {
+      "type": "string",
+      "enum": [
+        "left",
+        "right"
+      ]
+    }
+  },
+  "required": [
+    "pages",
+    "binding"
+  ],
+  "additionalProperties": false
+}
